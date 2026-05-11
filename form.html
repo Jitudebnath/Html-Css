@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h4>Fill your details</h4>
+        <!--using form in html with placholder-->
+        <form action="/action.php">
+            <input type="text" placeholder="username">
+            <br>
+            <br>
+            <input type="password" placeholder="password">
+            <!--use label here-->
+            <br>
+            <br>
+            <h5>Select your Class</h5>
+            <label for="1"></label>
+            <input type="radio" value="class 11" name="class" id="1">class 11
+            </label>
+            <br>
+            <br>
+            <!--use radio for single value-->
+            <label for="2">
+            <input type="radio" value="class 11" name="class" id="2">class 12
+            </label>
+            <br>
+            <br>
+            <!--checkbox for chossing multiple value-->
+            <h5>Select your fav subjects </h5>
+            <label for="math">
+                <input type="checkbox" value="math" name="subject" id="3">math
+            </label>
+            <br>
+            <label for="eng">
+                <input type="checkbox" value="eng" name="subject" id="4">eng
+            </label>
+            <br>
+            <label for="phy">
+                <input type="checkbox" value="phy" name="subject" id="5">phy
+            </label>
+            <br>
+            <label for="chem">
+                <input type="checkbox" value="chem" name="subject" id="6">chem
+            </label>
+            <br>
+            <br>
+            Select your city :
+            <!--use select here here-->
+            <select name="city">
+                <option value="Bhubaneswar">Bhubaneswar</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Banglore">Banglore</option>
+                <option value="Kolkata">Kolkata</option>
+                <option value="Pune">Pune</option>
+                <option value="Mumbai">Mumbai</option>
+            </select>
+            <br>
+            <br>
+            <textarea name="feedback" id="101" placeholder="please give your feedback here" rows="7">feedback</textarea>
+            <br>
+            <input type="submit" value="submit">
+        </form>
+    </body>
+</html>
